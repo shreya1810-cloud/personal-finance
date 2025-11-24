@@ -1,23 +1,23 @@
-import logo from './logo.svg';
-import './App.css';
+import React from "react";
+import Addbudget from "./Components/Addbudget";
+import Addexpense from "./Components/Addexpense";
+import BudgetList from "./Components/BudgetList";
+import "bootstrap/dist/css/bootstrap.min.css";
+import "./App.css";
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div className="container my-5">
+      <h2 className="text-center mb-4 fw-bold">Personal Finance Tracker</h2>
+      <div className="row">
+        <div className="col-md-4">
+          <Addbudget />
+          <Addexpense />
+        </div>
+        <div className="col-md-8">
+          <BudgetList />
+        </div>
+      </div>
     </div>
   );
 }
